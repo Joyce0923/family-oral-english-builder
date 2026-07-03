@@ -1,0 +1,9 @@
+{
+  "name": "family-oral-english-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local weekly oral English material and A4 poster builder for two children.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

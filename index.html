@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Family Oral English Builder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <aside class="control-panel" aria-label="Learning controls">
+          <div class="brand">
+            <img src="./assets/speech-cards.svg" alt="" class="brand-art" />
+            <div>
+              <p class="eyebrow">Family Oral English</p>
+              <h1>Weekly Builder</h1>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="childSelect">Child</label>
+            <select id="childSelect"></select>
+          </div>
+
+          <div class="field-grid">
+            <div class="field-group">
+              <label for="weekSelect">Week</label>
+              <select id="weekSelect"></select>
+            </div>
+            <div class="field-group">
+              <label for="themeSelect">Theme</label>
+              <select id="themeSelect"></select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="powerSelect">Power Up Level</label>
+            <select id="powerSelect"></select>
+          </div>
+
+          <div class="field-group">
+            <label for="stepSelect">Speaking Step</label>
+            <select id="stepSelect"></select>
+          </div>
+
+          <div class="field-group">
+            <label for="customWords">Word Bank</label>
+            <textarea id="customWords" rows="6" spellcheck="false"></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="customFrames">Sentence Frames</label>
+            <textarea id="customFrames" rows="6" spellcheck="false"></textarea>
+          </div>
+
+          <div class="button-row">
+            <button id="resetButton" type="button" class="secondary-button">Reset</button>
+            <button id="downloadButton" type="button" class="primary-button">Download A4 PNG</button>
+          </div>
+        </aside>
+
+        <section class="content-panel">
+          <div class="top-strip">
+            <div>
+              <p class="eyebrow">Current Week</p>
+              <h2 id="materialTitle">Theme</h2>
+            </div>
+            <div class="level-badge" id="levelBadge">PU 0</div>
+          </div>
+
+          <div class="material-grid">
+            <section class="material-block">
+              <h3>Word Bank</h3>
+              <div id="wordBank" class="word-bank"></div>
+            </section>
+
+            <section class="material-block">
+              <h3>Must Say</h3>
+              <ul id="sentenceFrames" class="clean-list"></ul>
+            </section>
+
+            <section class="material-block">
+              <h3>Ask & Answer</h3>
+              <div id="miniTalk" class="dialogue"></div>
+            </section>
+
+            <section class="material-block">
+              <h3>Mon-Sun Practice</h3>
+              <ul id="practiceRhythm" class="check-list"></ul>
+            </section>
+
+            <section class="material-block wide">
+              <h3>Weekend Mini Show</h3>
+              <p id="missionText" class="mission-text"></p>
+            </section>
+
+            <section class="material-block wide">
+              <h3>Little Sister Corner</h3>
+              <div id="sisterCorner" class="sister-corner"></div>
+            </section>
+          </div>
+        </section>
+
+        <aside class="poster-panel" aria-label="Poster preview">
+          <div class="poster-toolbar">
+            <div>
+              <p class="eyebrow">A4 Poster</p>
+              <h2>Print Preview</h2>
+            </div>
+          </div>
+          <div id="posterMount" class="poster-mount"></div>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
